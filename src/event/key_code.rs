@@ -368,6 +368,13 @@ impl KeyCode {
     }
 }
 
+impl From<char> for KeyCode {
+    /// Converts a character to [`KeyCode::Char`].
+    fn from(c: char) -> Self {
+        KeyCode::Char(c)
+    }
+}
+
 impl Display for KeyCode {
     /// Formats the `KeyCode` using the given formatter.
     ///
